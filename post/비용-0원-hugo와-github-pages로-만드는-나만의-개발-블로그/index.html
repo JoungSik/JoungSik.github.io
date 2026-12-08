@@ -154,9 +154,9 @@
 
                   
                   <span class="file-info-divider"></span>
-                  Modified <relative-time datetime="Wed, 18 Nov 2026 17:19:11 &#43;0000"
+                  Modified <relative-time datetime="Tue, 08 Dec 2026 08:14:05 &#43;0000"
                     class="no-wrap">
-                    Wed, 18 Nov 2026 17:19:11 &#43;0000</relative-time>
+                    Tue, 08 Dec 2026 08:14:05 &#43;0000</relative-time>
                   
                 </div>
               </div>
@@ -234,11 +234,11 @@
 <p>GitHub Pages 기능을 활용하기 때문에 <a href="https://github.com/">GitHub 계정</a>이 필요합니다.</p>
 <p>GitHub 계정을 생성했다면, 코드를 저장할 저장소 2개가 필요합니다. GitHub에서는 이를 저장소(Repository, 줄여서 repo)라고 부릅니다.</p>
 <p>GitHub 웹사이트에서 &lsquo;New repository&rsquo; 버튼을 통해 저장소를 생성합니다.</p>
-<p><img src="github_create_repo.png" alt="github_create_repo"></p>
+<p><img src="/post/%EB%B9%84%EC%9A%A9-0%EC%9B%90-hugo%EC%99%80-github-pages%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8/github_create_repo.png" alt="github_create_repo"></p>
 <p>이때 생성할 저장소 2개의 이름은 각각 <code>blog</code>와 <code>{UserName}.github.io</code>로 합니다.</p>
 <p><code>blog</code> 저장소는 다른 이름으로 만들어도 괜찮습니다. 하지만 <code>{UserName}.github.io</code> 저장소는 GitHub Pages 기능을 사용하기 위해 반드시 이 형식을 따라야 합니다. <code>{UserName}</code> 부분에는 본인의 GitHub 사용자 이름을 넣어야 합니다.</p>
 <p>예를 들어, 제 GitHub 사용자 이름은 <code>joungsik</code>이므로 저장소 이름은 <code>joungsik.github.io</code>가 됩니다.</p>
-<p><img src="github_my_page.png" alt="github_my_page"></p>
+<p><img src="/post/%EB%B9%84%EC%9A%A9-0%EC%9B%90-hugo%EC%99%80-github-pages%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8/github_my_page.png" alt="github_my_page"></p>
 <p>마지막으로, 블로그 콘텐츠를 생성하고 관리하는 도구인 <a href="https://gohugo.io/">Hugo</a>를 PC에 설치해야 합니다.</p>
 <p>Hugo는 Go 언어로 작성된 빠르고 유연한 <strong>정적 사이트 생성기(Static Site Generator, SSG)</strong> 입니다.</p>
 <p><a href="https://gohugo.io/installation/">Hugo 설치</a> 에서 PC 에 맞게 설치 방법을 찾아 설치합니다.</p>
@@ -248,13 +248,13 @@
 <p>저는 주로 Ruby로 개발하지만, 병렬 처리나 성능 최적화가 필요한 부분에서는 GoLang을 활용합니다. GoLang의 매력에 빠져, GoLang 기반의 정적 사이트 생성기를 찾던 중 Hugo를 선택하게 되었습니다.</p>
 <h2 id="블로그-생성">블로그 생성</h2>
 <p>Hugo는 다양한 명령어를 제공하지만, 이 글에서는 주로 사용하는 몇 가지 명령어 위주로 설명하겠습니다.</p>
-<p><img src="hugo_command.png" alt="hugo_command"></p>
+<p><img src="/post/%EB%B9%84%EC%9A%A9-0%EC%9B%90-hugo%EC%99%80-github-pages%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8/hugo_command.png" alt="hugo_command"></p>
 <p>먼저 블로그 프로젝트를 생성합니다. 터미널에서 다음 명령어를 실행합니다.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">hugo new site blog <span class="c1"># &#39;blog&#39;라는 이름의 새 Hugo 사이트 생성</span>
 </span></span></code></pre></div><p>이렇게 블로그 프로젝트를 생성합니다.</p>
 <p>그러면 다음처럼 프로젝트가 생성된걸 볼 수 있습니다.</p>
 <p>(참고: 저는 Markdown 미리보기가 편리한 <a href="https://code.visualstudio.com/">Visual Studio Code</a>를 사용하여 블로그 글을 작성하고 있습니다.)</p>
-<p><img src="visual_studio_code.png" alt="visual_studio_code"></p>
+<p><img src="/post/%EB%B9%84%EC%9A%A9-0%EC%9B%90-hugo%EC%99%80-github-pages%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8/visual_studio_code.png" alt="visual_studio_code"></p>
 <p>명령어를 실행하면 <code>blog</code> 디렉토리가 생성되고 그 안에 여러 파일과 디렉토리가 만들어집니다. 오늘은 이 중에서 콘텐츠가 저장될 <code>content</code>, 설정 파일인 <code>hugo.toml</code> 를 주로 다룰 것입니다.</p>
 <p>다른 디렉토리는 추후 필요할 때 설명하겠습니다.</p>
 <p>여기까지 진행했다면, 생성된 블로그 프로젝트를 앞서 만든 <code>blog</code> GitHub 저장소에 업로드합니다.</p>
@@ -266,7 +266,7 @@
 </span></span></code></pre></div><p>GitHub 의 blog 프로젝트, 즉 remote git 에 로컬 git 을 연결합니다.</p>
 <p>원격 저장소 주소는 해당 GitHub 저장소 페이지에서 확인할 수 있습니다.</p>
 <p>아래 이미지는 제 GitHub 입니다.</p>
-<p><img src="github_blog_remote.png" alt="github_blog_remote"></p>
+<p><img src="/post/%EB%B9%84%EC%9A%A9-0%EC%9B%90-hugo%EC%99%80-github-pages%EB%A1%9C-%EB%A7%8C%EB%93%9C%EB%8A%94-%EB%82%98%EB%A7%8C%EC%9D%98-%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8/github_blog_remote.png" alt="github_blog_remote"></p>
 <p>HTTPS 주소도 사용할 수 있지만, 저는 주로 SSH 주소를 사용합니다. GitHub에 SSH 키를 등록해두면 비밀번호 입력 없이 편리하게 작업할 수 있습니다.</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="cl">git remote add origin git@github.com:<span class="o">{</span>UserName<span class="o">}</span>/blog.git <span class="c1"># SSH 방식 {UserName}을 본인 계정으로 변경 </span>
 </span></span><span class="line"><span class="cl">
